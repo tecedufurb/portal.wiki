@@ -15,7 +15,16 @@
 **Download:** [PlayStore](https://play.google.com/store/apps/details?id=com.Furb.CaixaEAguaCicloHidrologico) | APK
 
 ***
+[Caixa E-Água Ocupação Humana](https://play.google.com/store/apps/details?id=com.Furb.Exemplo)<br />
+**Descrição:** Aplicativo de Realidade Aumentada que apresenta construções civis 3D nos marcadores.<br />
+**Download:** [PlayStore](https://play.google.com/store/apps/details?id=com.Furb.Exemplo) | APK
+
+***
 [FES](http://dsc.inf.furb.br/tcc/index.php?cd=7&tcc=1830)<br />
 **Descrição:** Ferramenta em Realidade Aumentada para ensino do sistema solar.<br />
 **Download:** [PlayStore](https://play.google.com/store/apps/details?id=com.DefaultCompany.FES) | APK
+***
+[AtmosGame - Defesa Civil](https://github.com/tecedufurb/AtmosGame-Defesa-Civil)<br />
+**Descrição:** Jogo em Realidade Virtual para ensinar sobre prevenção de desastres naturais.<br />
+**Download:** PlayStore | [APK](https://github.com/tecedufurb/AtmosGame-Defesa-Civil/blob/master/atmos_game.apk)
 ***
