@@ -8,7 +8,7 @@
 
 [AR-Quiz](https://github.com/tecedufurb/ar-quiz-app)<br />
 **Descrição:** Quiz em realidade aumentada desenvolvido utilizando o motor gráfico Unity3D junto com o SDK Vuforia. <br />
-**Download:** PlayStore | APK
+**Download:** PlayStore | [APK](https://github.com/tecedufurb/ar-quiz-app/blob/master/ar-quiz-fonte/ar_quiz.apk?raw=true)
 
 ***
 
