@@ -26,6 +26,12 @@
 **Descrição:** Ferramenta em Realidade Aumentada para ensino do sistema solar.<br />
 **Download:** [PlayStore](https://play.google.com/store/apps/details?id=com.DefaultCompany.FES) | APK
 ***
+
+[AtmosGame](https://github.com/tecedufurb/atmos-game)<br />
+**Descrição:** Jogo de clique para ensinar sobre a criação e proteção da mata ciliar.<br />
+**Download:** PlayStore | APK
+***
+
 [AtmosGame - Defesa Civil](https://github.com/tecedufurb/AtmosGame-Defesa-Civil)<br />
 **Descrição:** Jogo em Realidade Virtual para ensinar sobre prevenção de desastres naturais.<br />
 **Download:** PlayStore | [APK](https://github.com/tecedufurb/AtmosGame-Defesa-Civil/blob/master/atmos_game.apk)
