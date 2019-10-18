@@ -29,7 +29,7 @@
 
 [AtmosGame](https://github.com/tecedufurb/atmos-game)<br />
 **Descrição:** Jogo de clique para ensinar sobre a criação e proteção da mata ciliar.<br />
-**Download:** PlayStore | [APK](https://github.com/tecedufurb/atmos-game/raw/master/atmos-game.apk)
+**Download:** [PlayStore](https://play.google.com/store/apps/details?id=com.Furb.AtmosGame) | [APK](https://github.com/tecedufurb/atmos-game/raw/master/atmos-game.apk)
 ***
 
 [AtmosGame - Defesa Civil](https://github.com/tecedufurb/AtmosGame-Defesa-Civil)<br />
