@@ -6,6 +6,12 @@
 
 ***
 
+[Pluvia - Absorção da Água](https://github.com/tecedufurb/pluvia-absorcao-agua)<br />
+**Descrição:** Jogo em Realidade Virtual para representar os movimentos de seca e cheia do rio. <br />
+**Download:** [PlayStore](https://play.google.com/store/apps/details?id=com.tecedu.absorcaoagua) | [APK](https://github.com/tecedufurb/pluvia-absorcao-agua/raw/master/absorcao-agua-chuva/absorcao-agua.apk)
+
+***
+
 [AR-Quiz](https://github.com/tecedufurb/ar-quiz-app)<br />
 **Descrição:** Quiz em realidade aumentada desenvolvido utilizando o motor gráfico Unity3D junto com o SDK Vuforia. <br />
 **Download:** PlayStore | [APK](https://github.com/tecedufurb/ar-quiz-app/blob/master/ar-quiz-fonte/ar_quiz.apk?raw=true)
