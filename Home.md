@@ -20,7 +20,7 @@
 
 [Caixa E-Água Ciclo Hidrológico](https://github.com/tecedufurb/Caixa-e-Agua-AR)<br />
 **Descrição:** Quiz em Realidade Aumentada onde o objetivo é procurar pelas poças de água e responder as perguntas.<br />
-**Download:** [PlayStore](https://play.google.com/store/apps/details?id=com.Furb.CaixaEAguaCicloHidrologico) | APK
+**Download:** [PlayStore](https://play.google.com/store/apps/details?id=com.Furb.CaixaEAguaCicloHidrologico) | [APK](https://github.com/tecedufurb/Caixa-e-Agua-AR/raw/master/BonecoSkatista/ciclo_hidrologico.apk)
 
 ***
 [Caixa E-Água Ocupação Humana](https://play.google.com/store/apps/details?id=com.Furb.Exemplo)<br />
