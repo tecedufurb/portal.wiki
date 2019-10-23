@@ -1,13 +1,13 @@
 # Lista de Projetos TecEdu   FURB
 
 [Pluvia](https://github.com/tecedufurb/pluvia)<br />
-**Descrição:** Jogo de Realidade Virtual para representar o ciclo de sol/seca e chuvas/cheias. <br />
+**Descrição:** Jogo de Realidade Virtual para demonstrar o ciclo de seca e cheia dos rios. <br />
 **Download:** [PlayStore](https://play.google.com/store/apps/details?id=com.furb.pluvia&hl=pt_BR) | [APK](https://github.com/tecedufurb/pluvia/raw/master/pluvia.apk)
 
 ***
 
 [Pluvia - Absorção da Água](https://github.com/tecedufurb/pluvia-absorcao-agua)<br />
-**Descrição:** Jogo em Realidade Virtual para representar os movimentos de seca e cheia do rio. <br />
+**Descrição:** Jogo em Realidade Virtual para demonstrar o impacto da chuva em diferentes terrenos. <br />
 **Download:** [PlayStore](https://play.google.com/store/apps/details?id=com.tecedu.absorcaoagua) | [APK](https://github.com/tecedufurb/pluvia-absorcao-agua/raw/master/absorcao-agua-chuva/absorcao-agua.apk)
 
 ***
