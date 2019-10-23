@@ -11,11 +11,9 @@
 **Download:** [PlayStore](https://play.google.com/store/apps/details?id=com.tecedu.absorcaoagua) | [APK](https://github.com/tecedufurb/pluvia-absorcao-agua/raw/master/absorcao-agua-chuva/absorcao-agua.apk)
 
 ***
-
-[AR-Quiz](https://github.com/tecedufurb/ar-quiz-app)<br />
-**Descrição:** Quiz em realidade aumentada para auxiliar no ensino sobre a água. <br />
-**Download:** PlayStore | [APK](https://github.com/tecedufurb/ar-quiz-app/blob/master/ar-quiz-fonte/ar_quiz.apk?raw=true)
-
+[AtmosGame](https://github.com/tecedufurb/atmos-game)<br />
+**Descrição:** Jogo de clique para ensinar sobre a criação e proteção da mata ciliar.<br />
+**Download:** [PlayStore](https://play.google.com/store/apps/details?id=com.Furb.AtmosGame) | [APK](https://github.com/tecedufurb/atmos-game/raw/master/atmos-game.apk)
 ***
 
 [Caixa E-Água Ciclo Hidrológico](https://github.com/tecedufurb/Caixa-e-Agua-AR)<br />
@@ -28,14 +26,14 @@
 **Download:** [PlayStore](https://play.google.com/store/apps/details?id=com.Furb.Exemplo) | APK
 
 ***
+[AR-Quiz](https://github.com/tecedufurb/ar-quiz-app)<br />
+**Descrição:** Quiz em realidade aumentada para auxiliar no ensino sobre a água. <br />
+**Download:** PlayStore | [APK](https://github.com/tecedufurb/ar-quiz-app/blob/master/ar-quiz-fonte/ar_quiz.apk?raw=true)
+***
+
 [FES](http://dsc.inf.furb.br/tcc/index.php?cd=7&tcc=1830)<br />
 **Descrição:** Ferramenta em Realidade Aumentada para ensino do sistema solar.<br />
 **Download:** [PlayStore](https://play.google.com/store/apps/details?id=com.DefaultCompany.FES) | APK
-***
-
-[AtmosGame](https://github.com/tecedufurb/atmos-game)<br />
-**Descrição:** Jogo de clique para ensinar sobre a criação e proteção da mata ciliar.<br />
-**Download:** [PlayStore](https://play.google.com/store/apps/details?id=com.Furb.AtmosGame) | [APK](https://github.com/tecedufurb/atmos-game/raw/master/atmos-game.apk)
 ***
 
 [AtmosGame - Defesa Civil](https://github.com/tecedufurb/AtmosGame-Defesa-Civil)<br />
